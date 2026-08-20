@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>زمزم حیاط | Zamzam Hayat</title>
+
+<meta name="description" content="زمزم حیاط - تجهیزات تصفیه آب">
+<meta name="theme-color" content="#050505">
+
+<style>
+:root{
+ --bg:#050505;
+ --bg2:#0c0c0c;
+ --card:#111;
+ --card2:#171717;
+ --text:#fff;
+ --muted:#999;
+ --border:#262626;
+ --accent:#fff;
+ --danger:#ff4d4d;
+ --success:#42d392;
+ --shadow:0 20px 70px rgba(0,0,0,.35);
+}
+
+*{
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
+}
+
+html{
+ scroll-behavior:smooth;
+}
+
+body{
+ font-family:
+ Tahoma,
+ Arial,
+ sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.8;
+ overflow-x:hidden;
+}
+
+button,input,textarea,select{
+ font-family:inherit;
+}
+
+button{
+ cursor:pointer;
+}
+
+a{
+ color:inherit;
+ text-decoration:none;
+}
+
+.container{
+ width:min(1180px,92%);
+ margin:auto;
+}
+
+/* HEADER */
+
+header{
+ position:fixed;
+ top:0;
+ right:0;
+ left:0;
+ height:75px;
+ z-index:1000;
+ background:rgba(5,5,5,.78);
+ backdrop-filter:blur(20px);
+ border-bottom:1px solid var(--border);
+}
+
+.nav{
+ height:100%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+}
+
+.logo{
+ font-size:23px;
+ font-weight:900;
+ letter-spacing:-1px;
+}
+
+.logo span{
+ color:#aaa;
+ font-size:12px;
+ display:block;
+ margin-top:-8px;
+}
+
+.nav-links{
+ display:flex;
+ align-items:center;
+ gap:25px;
+}
+
+.nav-links a{
+ color:#aaa;
+ font-size:14px;
+ transition:.2s;
+}
+
+.nav-links a:hover{
+ color:#fff;
+}
+
+.nav-actions{
+ display:flex;
+ align-items:center;
+ gap:8px;
+}
+
+.icon-btn{
+ width:42px;
+ height:42px;
+ border:1px solid var(--border);
+ background:#101010;
+ color:white;
+ border-radius:12px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:17px;
+}
+
+.menu-btn{
+ display:none;
+}
+
+/* HERO */
+
+.hero{
+ min-height:100vh;
+ padding-top:75px;
+ display:flex;
+ align-items:center;
+ position:relative;
+ overflow:hidden;
+ background:
+ radial-gradient(circle at 80% 30%,#ffffff0c,transparent 35%),
+ radial-gradient(circle at 20% 80%,#ffffff07,transparent 35%);
+}
+
+.hero:before{
+ content:"";
+ position:absolute;
+ width:500px;
+ height:500px;
+ border:1px solid #ffffff0b;
+ border-radius:50%;
+ left:-200px;
+ top:20%;
+}
+
+.hero-content{
+ max-width:850px;
+ position:relative;
+ z-index:2;
+}
+
+.eyebrow{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+ border:1px solid var(--border);
+ padding:7px 13px;
+ border-radius:50px;
+ color:#aaa;
+ font-size:12px;
+ margin-bottom:22px;
+}
+
+.dot{
+ width:7px;
+ height:7px;
+ background:white;
+ border-radius:50%;
+ box-shadow:0 0 15px white;
+}
+
+.hero h1{
+ font-size:clamp(48px,8vw,105px);
+ line-height:1;
+ letter-spacing:-5px;
+ margin-bottom:25px;
+}
+
+.hero h1 span{
+ color:#666;
+}
+
+.hero p{
+ max-width:650px;
+ color:#999;
+ font-size:18px;
+ line-height:2;
+}
+
+.hero-buttons{
+ display:flex;
+ gap:12px;
+ margin-top:35px;
+ flex-wrap:wrap;
+}
+
+.btn{
+ border:1px solid var(--border);
+ background:white;
+ color:#050505;
+ padding:13px 22px;
+ border-radius:12px;
+ font-weight:bold;
+ transition:.2s;
+}
+
+.btn:hover{
+ transform:translateY(-2px);
+ box-shadow:0 10px 30px #fff2;
+}
+
+.btn.dark{
+ background:#111;
+ color:#fff;
+}
+
+.btn.full{
+ width:100%;
+}
+
+.hero-number{
+ margin-top:70px;
+ display:flex;
+ gap:50px;
+ flex-wrap:wrap;
+}
+
+.hero-number strong{
+ font-size:30px;
+ display:block;
+}
+
+.hero-number span{
+ color:#777;
+ font-size:12px;
+}
+
+/* SECTIONS */
+
+section{
+ padding:110px 0;
+}
+
+.section-head{
+ display:flex;
+ justify-content:space-between;
+ align-items:end;
+ margin-bottom:35px;
+ gap:20px;
+}
+
+.section-head h2{
+ font-size:38px;
+ letter-spacing:-2px;
+}
+
+.section-head p{
+ color:#777;
+ max-width:450px;
+ font-size:14px;
+}
+
+/* FILTER */
+
+.toolbar{
+ display:flex;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-bottom:30px;
+}
+
+.search{
+ flex:1;
+ min-width:250px;
+ position:relative;
+}
+
+.search input{
+ width:100%;
+ background:#0e0e0e;
+ border:1px solid var(--border);
+ color:white;
+ padding:14px 18px;
+ border-radius:12px;
+ outline:none;
+}
+
+.search input:focus{
+ border-color:#555;
+}
+
+.filters{
+ display:flex;
+ gap:8px;
+ flex-wrap:wrap;
+}
+
+.filter{
+ background:#101010;
+ color:#888;
+ border:1px solid var(--border);
+ border-radius:12px;
+ padding:11px 15px;
+}
+
+.filter.active{
+ background:white;
+ color:black;
+}
+
+/* PRODUCTS */
+
+.products{
+ display:grid;
+ grid-template-columns:
+ repeat(auto-fill,minmax(260px,1fr));
+ gap:18px;
+}
+
+.product{
+ background:var(--card);
+ border:1px solid var(--border);
+ border-radius:20px;
+ overflow:hidden;
+ transition:.3s;
+ position:relative;
+}
+
+.product:hover{
+ transform:translateY(-6px);
+ border-color:#444;
+ box-shadow:var(--shadow);
+}
+
+.product-image{
+ height:230px;
+ overflow:hidden;
+ background:#0a0a0a;
+ position:relative;
+}
+
+.product-image img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ transition:.5s;
+}
+
+.product:hover img{
+ transform:scale(1.05);
+}
+
+.badge{
+ position:absolute;
+ top:14px;
+ right:14px;
+ background:white;
+ color:black;
+ border-radius:8px;
+ padding:4px 8px;
+ font-size:10px;
+ font-weight:bold;
+}
+
+.heart{
+ position:absolute;
+ top:12px;
+ left:12px;
+ width:38px;
+ height:38px;
+ border-radius:10px;
+ background:#0009;
+ color:white;
+ border:1px solid #fff2;
+}
+
+.product-body{
+ padding:20px;
+}
+
+.product-category{
+ color:#666;
+ font-size:11px;
+}
+
+.product h3{
+ font-size:18px;
+ margin:6px 0;
+}
+
+.product-desc{
+ color:#777;
+ font-size:12px;
+ min-height:48px;
+}
+
+.price{
+ font-size:20px;
+ font-weight:bold;
+ margin:15px 0;
+}
+
+.product-actions{
+ display:flex;
+ gap:7px;
+}
+
+.product-actions button{
+ flex:1;
+}
+
+/* FEATURES */
+
+.features{
+ display:grid;
+ grid-template-columns:
+ repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+}
+
+.feature{
+ background:#0c0c0c;
+ border:1px solid var(--border);
+ border-radius:18px;
+ padding:28px;
+}
+
+.feature-icon{
+ font-size:27px;
+ margin-bottom:18px;
+}
+
+.feature h3{
+ margin-bottom:8px;
+}
+
+.feature p{
+ color:#777;
+ font-size:13px;
+}
+
+/* ABOUT */
+
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:50px;
+ align-items:center;
+}
+
+.about-big{
+ font-size:clamp(35px,5vw,70px);
+ line-height:1.1;
+ letter-spacing:-3px;
+}
+
+.about-text{
+ color:#888;
+ line-height:2;
+}
+
+/* CONTACT */
+
+.contact{
+ background:#fff;
+ color:#050505;
+ border-radius:30px;
+ padding:60px;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:50px;
+}
+
+.contact p{
+ color:#666;
+}
+
+.contact-number{
+ font-size:35px;
+ font-weight:900;
+ margin:25px 0;
+}
+
+.contact .btn{
+ background:#050505;
+ color:white;
+}
+
+/* FOOTER */
+
+footer{
+ border-top:1px solid var(--border);
+ padding:50px 0;
+ color:#666;
+}
+
+.footer-flex{
+ display:flex;
+ justify-content:space-between;
+ gap:20px;
+ flex-wrap:wrap;
+}
+
+.footer-logo{
+ color:white;
+ font-weight:bold;
+}
+
+/* MODAL */
+
+.modal{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#000d;
+ z-index:5000;
+ padding:20px;
+ overflow:auto;
+}
+
+.modal-box{
+ width:min(800px,100%);
+ margin:60px auto;
+ background:#101010;
+ border:1px solid #333;
+ border-radius:22px;
+ padding:28px;
+ position:relative;
+ box-shadow:0 30px 100px #000;
+}
+
+.close{
+ position:absolute;
+ left:18px;
+ top:18px;
+ width:38px;
+ height:38px;
+ border-radius:10px;
+ border:1px solid var(--border);
+ background:#181818;
+ color:white;
+}
+
+.modal-image{
+ width:100%;
+ max-height:400px;
+ object-fit:cover;
+ border-radius:15px;
+ margin:20px 0;
+}
+
+/* ADMIN */
+
+.admin-layout{
+ display:grid;
+ grid-template-columns:220px 1fr;
+ min-height:600px;
+}
+
+.admin-sidebar{
+ border-left:1px solid var(--border);
+ padding:10px;
+}
+
+.admin-sidebar button{
+ width:100%;
+ padding:13px;
+ background:none;
+ color:#777;
+ border:0;
+ text-align:right;
+ border-radius:10px;
+ margin-bottom:4px;
+}
+
+.admin-sidebar button.active,
+.admin-sidebar button:hover{
+ background:#1a1a1a;
+ color:white;
+}
+
+.admin-main{
+ padding:10px 25px;
+}
+
+.admin-login{
+ max-width:400px;
+ margin:70px auto;
+}
+
+.form-group{
+ margin-bottom:15px;
+}
+
+.form-group label{
+ display:block;
+ color:#888;
+ font-size:12px;
+ margin-bottom:5px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+ width:100%;
+ background:#090909;
+ border:1px solid var(--border);
+ color:white;
+ padding:13px;
+ border-radius:10px;
+ outline:none;
+}
+
+.form-group textarea{
+ min-height:110px;
+ resize:vertical;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:
+ repeat(auto-fit,minmax(160px,1fr));
+ gap:12px;
+ margin-bottom:25px;
+}
+
+.stat{
+ background:#151515;
+ border:1px solid var(--border);
+ padding:20px;
+ border-radius:15px;
+}
+
+.stat strong{
+ display:block;
+ font-size:27px;
+ color:white;
+}
+
+.stat span{
+ color:#666;
+ font-size:12px;
+}
+
+.admin-products{
+ display:grid;
+ grid-template-columns:
+ repeat(auto-fill,minmax(220px,1fr));
+ gap:12px;
+}
+
+.admin-product{
+ background:#151515;
+ border:1px solid var(--border);
+ padding:15px;
+ border-radius:15px;
+}
+
+.admin-product img{
+ width:100%;
+ height:120px;
+ object-fit:cover;
+ border-radius:10px;
+ margin-bottom:10px;
+}
+
+.admin-actions{
+ display:flex;
+ gap:5px;
+ margin-top:10px;
+}
+
+.small-btn{
+ flex:1;
+ padding:8px;
+ border-radius:8px;
+ border:1px solid var(--border);
+ background:#0d0d0d;
+ color:white;
+}
+
+.small-btn.danger{
+ color:#ff6666;
+}
+
+/* LANGUAGE */
+
+body.en{
+ direction:ltr;
+}
+
+body.en .admin-sidebar{
+ border-left:0;
+ border-right:1px solid var(--border);
+}
+
+body.en .admin-sidebar button{
+ text-align:left;
+}
+
+[dir="ltr"] .close{
+ left:auto;
+ right:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+.nav-links{
+ display:none;
+}
+
+.menu-btn{
+ display:flex;
+}
+
+.about,
+.contact{
+ grid-template-columns:1fr;
+}
+
+.contact{
+ padding:30px;
+}
+
+.admin-layout{
+ grid-template-columns:1fr;
+}
+
+.admin-sidebar{
+ border:0;
+ border-bottom:1px solid var(--border);
+ display:flex;
+ overflow:auto;
+}
+
+.admin-sidebar button{
+ min-width:120px;
+ text-align:center!important;
+}
+
+.admin-main{
+ padding:10px;
+}
+
+.hero h1{
+ letter-spacing:-3px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="container nav">
+
+<div class="logo">
+💧 زمزم حیاط
+<span>ZAMZAM HAYAT</span>
+</div>
+
+<div class="nav-links">
+<a href="#home">خانه</a>
+<a href="#products">محصولات</a>
+<a href="#about">درباره ما</a>
+<a href="#contact">تماس</a>
+</div>
+
+<div class="nav-actions">
+
+<button class="icon-btn" onclick="toggleLanguage()">
+<span id="langIcon">EN</span>
+</button>
+
+<button class="icon-btn menu-btn" onclick="mobileMenu()">
+☰
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+<span class="dot"></span>
+کیفیت آب، انتخاب شما
+</div>
+
+<h1>
+زمزم حیاط
+<br>
+<span>Water Solutions</span>
+</h1>
+
+<p>
+راهکاری حرفه‌ای برای تجهیزات تصفیه آب،
+دستگاه‌های خانگی، صنعتی، فیلتر و قطعات.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#products">
+<button class="btn">
+مشاهده محصولات
+</button>
+</a>
+
+<a href="tel:09122631560">
+<button class="btn dark">
+تماس با پشتیبانی
+</button>
+</a>
+
+</div>
+
+<div class="hero-number">
+
+<div>
+<strong>100+</strong>
+<span>محصول</span>
+</div>
+
+<div>
+<strong>24/7</strong>
+<span>پشتیبانی</span>
+</div>
+
+<div>
+<strong>RO</strong>
+<span>تخصص تصفیه</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+<div class="container">
+
+<div class="section-head">
+
+<div>
+<h2>محصولات</h2>
+</div>
+
+<p>
+دستگاه‌ها و تجهیزات تصفیه آب را
+بر اساس نیاز خود پیدا کنید.
+</p>
+
+</div>
+
+<div class="toolbar">
+
+<div class="search">
+
+<input
+id="search"
+placeholder="جستجوی محصول..."
+oninput="renderProducts()">
+
+</div>
+
+<div id="filters" class="filters"></div>
+
+</div>
+
+<div id="productsGrid" class="products"></div>
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section>
+
+<div class="container">
+
+<div class="section-head">
+
+<h2>چرا زمزم حیاط؟</h2>
+
+</div>
+
+<div class="features">
+
+<div class="feature">
+<div class="feature-icon">◉</div>
+<h3>انتخاب مطمئن</h3>
+<p>
+اطلاعات محصولات برای انتخاب بهتر در اختیار شماست.
+</p>
+</div>
+
+<div class="feature">
+<div class="feature-icon">↗</div>
+<h3>قیمت و مشخصات</h3>
+<p>
+مشاهده قیمت و مشخصات محصولات در یک محیط ساده.
+</p>
+</div>
+
+<div class="feature">
+<div class="feature-icon">⌁</div>
+<h3>پشتیبانی</h3>
+<p>
+برای خرید و دریافت مشاوره با مجموعه تماس بگیرید.
+</p>
+</div>
+
+<div class="feature">
+<div class="feature-icon">◇</div>
+<h3>تجهیزات متنوع</h3>
+<p>
+از دستگاه خانگی تا تجهیزات صنعتی و قطعات.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container about">
+
+<div class="about-big">
+آب بهتر،
+زندگی بهتر.
+</div>
+
+<div class="about-text">
+<h2>زمزم حیاط</h2>
+
+<p>
+ما در زمزم حیاط روی ارائه تجهیزات و راهکارهای
+تصفیه آب تمرکز داریم. هدف ما این است که
+انتخاب دستگاه و تجهیزات مناسب برای شما
+ساده، شفاف و سریع باشد.
+</p>
+
+<br>
+
+<p>
+برای دریافت قیمت روز، موجودی و مشاوره،
+با پشتیبانی مجموعه در ارتباط باشید.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="contact">
+
+<div>
+
+<h2>با ما در ارتباط باشید</h2>
+
+<p>
+برای استعلام قیمت، موجودی و مشاوره خرید
+با ما تماس بگیرید.
+</p>
+
+<div class="contact-number">
+09122631560
+</div>
+
+<a href="tel:09122631560">
+<button class="btn">
+تماس مستقیم
+</button>
+</a>
+
+</div>
+
+<div>
+
+<h2>پشتیبانی</h2>
+
+<p>
+ساعات پاسخگویی و اطلاعات بیشتر را
+می‌توانید از طریق تماس دریافت کنید.
+</p>
+
+<br>
+
+<a href="https://wa.me/989122631560" target="_blank">
+<button class="btn">
+WhatsApp
+</button>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="container footer-flex">
+
+<div>
+<div class="footer-logo">💧 زمزم حیاط</div>
+<div>Water Solutions</div>
+</div>
+
+<div>
+پشتیبانی: 09122631560
+</div>
+
+<div>
+© 2026 Zamzam Hayat
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- PRODUCT MODAL -->
+
+<div class="modal" id="productModal">
+
+<div class="modal-box">
+
+<button class="close" onclick="closeProduct()">×</button>
+
+<img id="modalImage" class="modal-image">
+
+<div id="modalCategory" class="product-category"></div>
+
+<h2 id="modalName"></h2>
+
+<p id="modalDescription" style="color:#888"></p>
+
+<div id="modalPrice" class="price"></div>
+
+<a href="tel:09122631560">
+<button class="btn full">
+استعلام و خرید
+</button>
+</a>
+
+</div>
+
+</div>
+
+
+<!-- ADMIN -->
+
+<div class="modal" id="adminModal">
+
+<div class="modal-box">
+
+<button class="close" onclick="closeAdmin()">×</button>
+
+<div id="adminLogin">
+
+<div class="admin-login">
+
+<div class="eyebrow">
+🔐 مدیریت
+</div>
+
+<h2>ورود مدیر</h2>
+
+<br>
+
+<div class="form-group">
+
+<label>رمز عبور</label>
+
+<input
+id="adminPassword"
+type="password"
+autocomplete="current-password"
+placeholder="••••••••">
+
+</div>
+
+<button class="btn full" onclick="adminLogin()">
+ورود
+</button>
+
+<p
+id="loginError"
+style="color:#ff6666;margin-top:10px">
+</p>
+
+</div>
+
+</div>
+
+
+<div id="adminPanel" style="display:none">
+
+<div class="admin-layout">
+
+<aside class="admin-sidebar">
+
+<button class="active" onclick="adminPage('dashboard')">
+داشبورد
+</button>
+
+<button onclick="adminPage('products')">
+محصولات
+</button>
+
+<button onclick="adminPage('settings')">
+تنظیمات
+</button>
+
+<button onclick="adminLogout()">
+خروج
+</button>
+
+</aside>
+
+
+<main class="admin-main">
+
+<div id="adminDashboard">
+
+<h2>داشبورد</h2>
+
+<br>
+
+<div class="stats">
+
+<div class="stat">
+<strong id="statProducts">0</strong>
+<span>تعداد محصولات</span>
+</div>
+
+<div class="stat">
+<strong id="statCategories">0</strong>
+<span>دسته‌بندی</span>
+</div>
+
+<div class="stat">
+<strong>09122631560</strong>
+<span>پشتیبانی</span>
+</div>
+
+<div class="stat">
+<strong id="statFav">0</strong>
+<span>علاقه‌مندی‌ها</span>
+</div>
+
+</div>
+
+<div class="feature">
+
+<h3>وضعیت سایت</h3>
+
+<p>
+سایت فعال است و اطلاعات محصولات
+در مرورگر ذخیره می‌شوند.
+</p>
+
+</div>
+
+</div>
+
+
+<div id="adminProductsPage" style="display:none">
+
+<h2>مدیریت محصولات</h2>
+
+<br>
+
+<div class="feature">
+
+<h3>افزودن محصول</h3>
+
+<br>
+
+<div class="form-group">
+<label>نام محصول</label>
+<input id="pName">
+</div>
+
+<div class="form-group">
+<label>قیمت</label>
+<input id="pPrice">
+</div>
+
+<div class="form-group">
+<label>دسته‌بندی</label>
+<select id="pCategory">
+<option>خانگی</option>
+<option>صنعتی</option>
+<option>فیلتر</option>
+<option>ممبران</option>
+<option>قطعات</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>تصویر</label>
+<input id="pImage" placeholder="URL تصویر">
+</div>
+
+<div class="form-group">
+<label>توضیحات</label>
+<textarea id="pDescription"></textarea>
+</div>
+
+<button class="btn" onclick="addProduct()">
+افزودن محصول
+</button>
+
+</div>
+
+<br>
+
+<div id="adminProductsList"
+class="admin-products">
+</div>
+
+</div>
+
+
+<div id="adminSettings" style="display:none">
+
+<h2>تنظیمات</h2>
+
+<br>
+
+<div class="feature">
+
+<h3>اطلاعات پشتیبانی</h3>
+
+<br>
+
+<div class="form-group">
+
+<label>شماره پشتیبانی</label>
+
+<input
+id="supportNumber"
+value="09122631560">
+
+</div>
+
+<button class="btn" onclick="saveSettings()">
+ذخیره تنظیمات
+</button>
+
+</div>
+
+<br>
+
+<div class="feature">
+
+<h3>مدیریت اطلاعات</h3>
+
+<br>
+
+<button class="btn dark"
+onclick="exportData()">
+خروجی اطلاعات
+</button>
+
+<button class="btn dark"
+onclick="resetProducts()">
+بازنشانی محصولات
+</button>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* =========================
+   DATABASE
+========================= */
+
+const DEFAULT_PRODUCTS=[
+
+{
+id:1,
+name:"دستگاه تصفیه آب ۶ مرحله‌ای",
+price:"۱۲,۵۰۰,۰۰۰ تومان",
+category:"خانگی",
+image:"https://images.unsplash.com/photo-1564419320461-6870880221ad?auto=format&fit=crop&w=1000&q=80",
+description:"دستگاه تصفیه آب خانگی ۶ مرحله‌ای مناسب مصرف روزانه.",
+featured:true
+},
+
+{
+id:2,
+name:"دستگاه RO صنعتی",
+price:"تماس بگیرید",
+category:"صنعتی",
+image:"https://images.unsplash.com/photo-1581093458791-9d42e3cdb9f5?auto=format&fit=crop&w=1000&q=80",
+description:"سیستم اسمز معکوس صنعتی در ظرفیت‌های مختلف.",
+featured:true
+},
+
+{
+id:3,
+name:"فیلتر تصفیه آب",
+price:"۳۵۰,۰۰۰ تومان",
+category:"فیلتر",
+image:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=80",
+description:"فیلتر مناسب انواع دستگاه‌های تصفیه آب."
+},
+
+{
+id:4,
+name:"ممبران RO",
+price:"۸۵۰,۰۰۰ تومان",
+category:"ممبران",
+image:"https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1000&q=80",
+description:"ممبران اسمز معکوس برای سیستم‌های تصفیه آب."
+},
+
+{
+id:5,
+name:"پمپ تصفیه آب",
+price:"تماس بگیرید",
+category:"قطعات",
+image:"https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1000&q=80",
+description:"پمپ مناسب سیستم‌های تصفیه آب خانگی."
+}
+
+];
+
+
+let products=
+JSON.parse(
+localStorage.getItem("zamzam_products")
+)||DEFAULT_PRODUCTS;
+
+let favorites=
+JSON.parse(
+localStorage.getItem("zamzam_favorites")
+)||[];
+
+let activeCategory="همه";
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+function saveProducts(){
+
+localStorage.setItem(
+"zamzam_products",
+JSON.stringify(products)
+);
+
+}
+
+
+function renderFilters(){
+
+const categories=[
+"همه",
+...new Set(
+products.map(p=>p.category)
+)
+];
+
+document.getElementById("filters").innerHTML=
+categories.map(category=>`
+
+<button
+class="filter ${category===activeCategory?"active":""}"
+onclick="setCategory('${category}')">
+
+${category}
+
+</button>
+
+`).join("");
+
+}
+
+
+function setCategory(category){
+
+activeCategory=category;
+
+renderProducts();
+
+}
+
+
+function renderProducts(){
+
+const search=
+document.getElementById("search")
+.value
+.toLowerCase()
+.trim();
+
+const list=
+products.filter(product=>{
+
+const matchSearch=
+product.name
+.toLowerCase()
+.includes(search) ||
+
+product.description
+.toLowerCase()
+.includes(search);
+
+const matchCategory=
+activeCategory==="همه" ||
+product.category===activeCategory;
+
+return matchSearch&&matchCategory;
+
+});
+
+
+document.getElementById("productsGrid").innerHTML=
+
+list.map(product=>`
+
+<article class="product">
+
+<div class="product-image">
+
+<img
+src="${product.image}"
+alt="${product.name}"
+onerror="this.src='https://via.placeholder.com/800x500?text=Zamzam'">
+
+${product.featured?
+'<span class="badge">ویژه</span>':""}
+
+<button
+class="heart"
+onclick="toggleFavorite(${product.id})">
+
+${favorites.includes(product.id)?"♥":"♡"}
+
+</button>
+
+</div>
+
+<div class="product-body">
+
+<div class="product-category">
+${product.category}
+</div>
+
+<h3>${product.name}</h3>
+
+<div class="product-desc">
+${product.description}
+</div>
+
+<div class="price">
+${product.price}
+</div>
+
+<div class="product-actions">
+
+<button
+class="btn"
+onclick="openProduct(${product.id})">
+جزئیات
+</button>
+
+<a
+href="tel:09122631560"
+style="flex:1">
+
+<button
+class="btn dark"
+style="width:100%">
+تماس
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</article>
+
+`).join("");
+
+renderFilters();
+
+}
+
+
+/* =========================
+   FAVORITES
+========================= */
+
+function toggleFavorite(id){
+
+if(favorites.includes(id)){
+
+favorites=
+favorites.filter(x=>x!==id);
+
+}else{
+
+favorites.push(id);
+
+}
+
+localStorage.setItem(
+"zamzam_favorites",
+JSON.stringify(favorites)
+);
+
+renderProducts();
+
+updateStats();
+
+}
+
+
+/* =========================
+   PRODUCT MODAL
+========================= */
+
+function openProduct(id){
+
+const p=
+products.find(x=>x.id===id);
+
+if(!p)return;
+
+document.getElementById("modalImage").src=p.image;
+
+document.getElementById("modalCategory")
+.innerText=p.category;
+
+document.getElementById("modalName")
+.innerText=p.name;
+
+document.getElementById("modalDescription")
+.innerText=p.description;
+
+document.getElementById("modalPrice")
+.innerText=p.price;
+
+document.getElementById("productModal")
+.style.display="block";
+
+}
+
+
+function closeProduct(){
+
+document.getElementById("productModal")
+.style.display="none";
+
+}
+
+
+/* =========================
+   ADMIN
+========================= */
+
+/*
+ مسیر ورود مدیر در این نسخه:
+ با دکمه مخفی مدیریت در هدر.
+ رمز داخل صفحه عمومی نمایش داده نمی‌شود.
+*/
+
+const ADMIN_PASSWORD=
+"Zamzam@1405";
+
+
+function openAdmin(){
+
+document.getElementById("adminModal")
+.style.display="block";
+
+if(
+sessionStorage.getItem("zamzam_admin")
+==="1"
+){
+
+showAdmin();
+
+}
+
+}
+
+
+function closeAdmin(){
+
+document.getElementById("adminModal")
+.style.display="none";
+
+}
+
+
+function adminLogin(){
+
+const password=
+document.getElementById("adminPassword")
+.value;
+
+if(password===ADMIN_PASSWORD){
+
+sessionStorage.setItem(
+"zamzam_admin",
+"1"
+);
+
+document.getElementById("loginError")
+.innerText="";
+
+showAdmin();
+
+}else{
+
+document.getElementById("loginError")
+.innerText=
+"ورود ناموفق.";
+
+}
+
+}
+
+
+function showAdmin(){
+
+document.getElementById("adminLogin")
+.style.display="none";
+
+document.getElementById("adminPanel")
+.style.display="block";
+
+updateStats();
+
+renderAdminProducts();
+
+}
+
+
+function adminLogout(){
+
+sessionStorage.removeItem(
+"zamzam_admin"
+);
+
+document.getElementById("adminPanel")
+.style.display="none";
+
+document.getElementById("adminLogin")
+.style.display="block";
+
+document.getElementById("adminPassword")
+.value="";
+
+}
+
+
+function adminPage(page){
+
+document.getElementById("adminDashboard")
+.style.display=
+page==="dashboard"?"block":"none";
+
+document.getElementById("adminProductsPage")
+.style.display=
+page==="products"?"block":"none";
+
+document.getElementById("adminSettings")
+.style.display=
+page==="settings"?"block":"none";
+
+if(page==="products")
+renderAdminProducts();
+
+}
+
+
+function updateStats(){
+
+document.getElementById("statProducts")
+.innerText=products.length;
+
+document.getElementById("statCategories")
+.innerText=
+new Set(
+products.map(x=>x.category)
+).size;
+
+document.getElementById("statFav")
+.innerText=
+favorites.length;
+
+}
+
+
+/* =========================
+   ADD PRODUCT
+========================= */
+
+function addProduct(){
+
+const name=
+document.getElementById("pName")
+.value.trim();
+
+const price=
+document.getElementById("pPrice")
+.value.trim();
+
+const category=
+document.getElementById("pCategory")
+.value;
+
+const image=
+document.getElementById("pImage")
+.value.trim();
+
+const description=
+document.getElementById("pDescription")
+.value.trim();
+
+
+if(!name||!price){
+
+alert("نام و قیمت را وارد کنید.");
+
+return;
+
+}
+
+
+products.unshift({
+
+id:Date.now(),
+
+name,
+
+price,
+
+category,
+
+image:
+image||
+"https://via.placeholder.com/800x500?text=Zamzam+Hayat",
+
+description:
+description||
+"توضیحات محصول."
+
+});
+
+
+saveProducts();
+
+renderProducts();
+
+renderAdminProducts();
+
+updateStats();
+
+
+document.getElementById("pName").value="";
+document.getElementById("pPrice").value="";
+document.getElementById("pImage").value="";
+document.getElementById("pDescription").value="";
+
+}
+
+
+/* =========================
+   ADMIN PRODUCTS
+========================= */
+
+function renderAdminProducts(){
+
+document.getElementById("adminProductsList")
+.innerHTML=
+
+products.map(p=>`
+
+<div class="admin-product">
+
+<img
+src="${p.image}"
+onerror="this.src='https://via.placeholder.com/500x300?text=Zamzam'">
+
+<strong>${p.name}</strong>
+
+<p style="color:#777">
+${p.category}
+</p>
+
+<p>
+${p.price}
+</p>
+
+<div class="admin-actions">
+
+<button
+class="small-btn"
+onclick="editProduct(${p.id})">
+ویرایش
+</button>
+
+<button
+class="small-btn danger"
+onclick="deleteProduct(${p.id})">
+حذف
+</button>
+
+</div>
+
+</div>
+
+`).join("");
+
+}
+
+
+function editProduct(id){
+
+const p=
+products.find(x=>x.id===id);
+
+if(!p)return;
+
+const name=
+prompt("نام محصول:",p.name);
+
+if(name===null)return;
+
+const price=
+prompt("قیمت:",p.price);
+
+if(price===null)return;
+
+p.name=name;
+
+p.price=price;
+
+saveProducts();
+
+renderProducts();
+
+renderAdminProducts();
+
+}
+
+
+function deleteProduct(id){
+
+if(!confirm("محصول حذف شود؟"))
+return;
+
+products=
+products.filter(x=>x.id!==id);
+
+saveProducts();
+
+renderProducts();
+
+renderAdminProducts();
+
+updateStats();
+
+}
+
+
+/* =========================
+   SETTINGS
+========================= */
+
+function saveSettings(){
+
+const number=
+document.getElementById("supportNumber")
+.value.trim();
+
+localStorage.setItem(
+"zamzam_support",
+number
+);
+
+alert("تنظیمات ذخیره شد.");
+
+}
+
+
+function exportData(){
+
+const blob=
+new Blob(
+[
+JSON.stringify(products,null,2)
+],
+{
+type:"application/json"
+}
+);
+
+const url=
+URL.createObjectURL(blob);
+
+const a=
+document.createElement("a");
+
+a.href=url;
+
+a.download=
+"zamzam-hayat-products.json";
+
+a.click();
+
+URL.revokeObjectURL(url);
+
+}
+
+
+function resetProducts(){
+
+if(!confirm("محصولات به حالت اولیه برگردند؟"))
+return;
+
+products=
+JSON.parse(
+JSON.stringify(DEFAULT_PRODUCTS)
+);
+
+saveProducts();
+
+renderProducts();
+
+renderAdminProducts();
+
+updateStats();
+
+}
+
+
+/* =========================
+   LANGUAGE
+========================= */
+
+let english=false;
+
+
+function toggleLanguage(){
+
+english=!english;
+
+document.body.classList.toggle(
+"en",
+english
+);
+
+document.documentElement.dir=
+english?"ltr":"rtl";
+
+document.documentElement.lang=
+english?"en":"fa";
+
+document.getElementById("langIcon")
+.innerText=
+english?"FA":"EN";
+
+if(english){
+
+document.title=
+"Zamzam Hayat | Water Solutions";
+
+}else{
+
+document.title=
+"زمزم حیاط | تصفیه آب";
+
+}
+
+}
+
+
+/* =========================
+   NAV
+========================= */
+
+function mobileMenu(){
+
+const nav=
+document.querySelector(".nav-links");
+
+if(
+nav.style.display==="flex"
+){
+
+nav.style.display="none";
+
+}else{
+
+nav.style.display="flex";
+
+nav.style.position="absolute";
+
+nav.style.top="75px";
+
+nav.style.right="0";
+
+nav.style.left="0";
+
+nav.style.background="#080808";
+
+nav.style.padding="20px";
+
+nav.style.flexDirection="column";
+
+}
+
+}
+
+
+/* =========================
+   INITIAL
+========================= */
+
+renderProducts();
+
+updateStats();
+
+
+/* CLOSE MODALS */
+
+window.onclick=function(e){
+
+if(e.target===
+document.getElementById("productModal")){
+
+closeProduct();
+
+}
+
+if(e.target===
+document.getElementById("adminModal")){
+
+closeAdmin();
+
+}
+
+};
+
+</script>
+
+</body>
+</html>
